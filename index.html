@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10070c" />
+  <title>For You, With Love ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="hearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Back to home"><span>♡</span> a little world for you</a>
+    <button class="music-toggle" id="musicToggle" aria-label="Play or pause music">
+      <span class="music-icon">♫</span><span id="musicLabel">Play our song</span> 
+    </button>
+  </header>
+
+  <nav class="nav-tabs" aria-label="Website sections">
+    <button class="nav-tab active" data-target="home">Home</button>
+    <button class="nav-tab" data-target="birthday">Birthday</button>
+    <button class="nav-tab" data-target="memories">Memories</button>
+    <button class="nav-tab" data-target="song">Our song</button>
+    <button class="nav-tab" data-target="letter">Letter</button>
+    <button class="nav-tab" data-target="secret">Secret</button>
+  </nav>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> MADE WITH LOVE · JUST FOR YOU MY WIFE</p>
+          <p class="tiny-date">A little reminder of how special you are</p>
+          <h1>For the girl<br>who makes life<br><em>feel like magic.</em></h1>
+          <p class="hero-text">Internet ki is chhoti si duniya ka har kona tumhara hai. Iski har chhoti detail tumhe yeh ehsaas dilane ka ek tareeka hai ki tum mere liye important ho — aaj bhi aur har din ❤️.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-go="birthday">Open your surprise <span>↗</span></button>
+            <button class="text-btn" data-go="memories">Wander through memories <span>→</span></button>
+          </div>
+          <div class="signature"><span class="signature-line"></span><span>made especially for you my WIFE</span> <b>♡</b></div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="photo-frame hero-photo">
+            <img src="photo2.png" alt="A favourite memory" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+            <div class="placeholder-content"><span>♡</span><small>YOUR FAVOURITE PHOTO</small><p>Add a photo in the <b>images</b> folder</p></div>
+          </div>
+          <div class="floating-note note-top">you are a little bit of magic ✦</div>
+          <div class="floating-note note-bottom"><span>♡</span> my favourite person</div>
+          <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div><div class="sparkle sparkle-three">✦</div>
+        </div>
+      </div>
+      <div class="scroll-hint"><span></span> THERE'S MORE WAITING FOR YOU</div>
+    </section>
+
+    <section class="page section-page" id="birthday">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> TODAY IS ALL ABOUT YOU</p>
+        <h2>Happy Birthday,<br><em class="name-placeholder" id="birthdayName">Beautiful</em> ♡</h2>
+        <p>Ek aur khoobsurat saal, jisme tum bilkul waisi hi rehna jaisi tum ho — unique, wonderful aur sabse special. Kabhi mat badalna, kyunki tumhara apna andaaz hi tumhari sabse khoobsurat magic hai♡.</p>
+      </div>
+      <div class="birthday-card">
+        <div class="cake-scene" aria-label="Birthday cake illustration">
+          <div class="cake-glow"></div>
+          <div class="candle"><span class="flame"></span></div>
+          <div class="cake-top"></div><div class="cake-layer layer-one"></div><div class="cake-layer layer-two"></div>
+          <div class="cake-plate"></div>
+          <span class="cake-heart">♡</span>
+        </div>
+        <div class="birthday-message">
+          <span class="mini-label">A WISH FOR YOU</span>
+          <h3>May life be<br><em>kind to your heart.</em>
+          </h3><p>I wish ki tumhari zindagi ka yeh naya chapter tumhare liye muskurane ki chhoti-chhoti wajah, bade sapno ka poora hona, sukoon bhare din, achanak milne wali khushiyan aur aise log lekar aaye jo tumhe utna hi pyaar karein jitna tum deserve karti ho. ❤️".</p>
+          <button class="btn btn-primary" id="wishBtn">Make a wish <span>✧</span></button>
+          <p>
+        </div>
+      </div>
+      <p class="wish-result" id="wishResult" aria-live="polite"></p>
+    </section>
+
+    <section class="page section-page" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2>Our little <em>gallery.</em></h2>
+        <p>Some moments deserve to stay a little longer.</p>
+      </div>
+      <div class="memory-grid">
+        <button class="memory-card memory-large" data-photo="images/photo1.jpg" data-caption="A memory I will always treasure.">
+          <div class="memory-image"><img src="photo1.png" alt="Memory one" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-hint">ADD PHOTO 01</span><span class="image-heart">♡</span></div>
+          <span class="memory-caption">A memory I will always treasure.</span><span class="memory-date">OUR LITTLE MOMENT · 01</span>
+        </button>
+        <button class="memory-card memory-offset" data-photo="images/photo2.jpg" data-caption="One picture, a thousand feelings.">
+          <div class="memory-image"><img src="photo.jpeg" alt="Memory two" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-hint">ADD PHOTO 02</span><span class="image-heart">♡</span></div>
+          <span class="memory-caption">One picture, a thousand feelings.</span><span class="memory-date">OUR LITTLE MOMENT · 02</span>
+        </button>
+        <button class="memory-card" data-photo="images/photo3.jpg" data-caption="My favourite moments have you in them.">
+          <div class="memory-image"><img src="photo3.jpeg" alt="Memory three" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span class="image-hint">ADD PHOTO 03</span><span class="image-heart">♡</span></div>
+          <span class="memory-caption">My favourite moments have you in them.</span><span class="memory-date">OUR LITTLE MOMENT · 03</span>
+        </button>
+      </div>
+      <p class="small-tip">Tip: replace photo1.jpg, photo2.jpg and photo3.jpg inside the images folder with your own photos.</p>
+    </section>
+
+    <section class="page section-page" id="song">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PRESS PLAY, THINK OF US</p>
+        <h2>A song that feels like <em>you.</em></h2>
+        <p>Some feelings are easier to say with music.</p>
+      </div>
+      <div class="song-card">
+        <div class="album-art">
+          <div class="album-ring ring-a"></div><div class="album-ring ring-b"></div><div class="album-heart">♡</div>
+          <div class="equalizer"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="song-info">
+          <span class="mini-label">A LITTLE PIECE OF US</span>
+          <h3 id="songTitle">Our song</h3>
+          <p id="songArtist">A song chosen just for you</p>
+          <div class="audio-controls">
+            <button class="round-play" id="bigPlay" aria-label="Play song">▶</button>
+            <div class="track-area"><div class="track"><span id="trackProgress"></span></div><div class="track-time"><span id="currentTime">0:00</span><span id="duration">0:00</span></div></div>
+          </div>
+          <p class="small-tip left-tip">Add your MP3 as <b>song.mp3</b> inside the music folder.</p>
+        </div>
+      </div>
+      <audio id="audio" preload="metadata" src="song.mp3"></audio>
+    </section>
+
+    <section class="page section-page" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> SOMETHING FROM MY HEART</p>
+        <h2>A letter, <em>just for you.</em></h2>
+        <p>Take a breath, open it slowly.</p>
+      </div>
+      <div class="letter-wrap">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div><div class="letter-paper">
+            <span class="letter-top-heart">♡</span>
+            <p class="letter-dear">To my Love,</p>
+            <div class="letter-preview">There are a few things I want you to know...</div>
+            <div class="letter-full" id="letterFull">
+              <p>Happy birthday, my love. ♡</p>
+              <p>Mujhe umeed hai ki tum jaanti ho ki tum meri duniya mein kitni khushiyan lekar aati ho. 🥹❤️ Sirf bade-bade moments hi nahi, balki tumhari chhoti-chhoti baatein, tumhari pyari si smile 😊, tumhara apne aap mein rehne ka andaaz ✨ aur hamari saath banayi hui har ek memory mere liye bahut special hai. 🫶🏻💗</p>
+              <p>Aaj main chahta hoon ki tum khud ko special, appreciated aur loved feel karo. 🎀💕 Tum deserve karti ho ki tumhara aane wala saal khoobsurat surprises 🎁, sukoon bhare din 🌸, dher saari hasi 😂 aur tumhare dil ki har khwahish poori hone ki khushi se bhara ho. 🌷✨</p>
+              <p>Thank you, tum jaisi ho waisi hi rehne ke liye. ❤️ Meri bas yahi khwahish hai ki hum aage bhi aur khoobsurat memories banayein 📸, saath mein dher saari smiles share karein 😊 aur tumhari zindagi mein hamesha khushiyon ki wajah banein. 💗
+
+Hamesha khush rehna, chamakti rehna aur kabhi apna asli andaaz mat khona. 🌙🦋✨</p>
+              <p class="letter-sign">Always cheering for you,<br><em>My Love</em> ♡</p>
+            </div>
+          </div>
+          <div class="envelope-front"></div><div class="envelope-flap"></div>
+        </div>
+        <button class="btn btn-primary" id="openLetter">Open your letter <span>♡</span></button>
+        <p class="small-tip">You can edit the letter text in index.html to make it more personal.</p>
+      </div>
+    </section>
+
+    <section class="page section-page" id="secret">
+      <div class="secret-scene">
+        <div class="secret-stars">✦　·　✧　·　✦</div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> JUST BETWEEN US</p>
+        <h2>One last little <em>secret.</em></h2>
+        <p class="secret-intro">I saved one more thing for you. No hints. Just trust the magic.</p>
+        <div class="lock-orb"><div class="orb-inner"><span>♡</span></div><div class="orb-ring"></div></div>
+        <button class="btn btn-primary" id="secretBtn">Unlock my secret <span>↗</span></button>
+        <div class="secret-reveal" id="secretReveal" aria-live="polite">
+          <span class="reveal-heart">♥</span>
+          <h3>Out of all the little things life gives us,<br>
+            <em>you are one of my favourite</em>
+          </h3>
+          <p>Main chahta hoon ki tum khud ki value samjho, apni khoobiyon ko pehchaano aur khud ko bhi utna hi special samjho jitna tum mere aur tumse pyaar karne wale logon ke liye ho. 🥹❤️</p>  
+          <div class="secret-signature">My Love always for you in any situation ♡</div>
+          
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="finale">
+      <span>♡</span>
+      <p>THE WORLD IS BETTER WITH YOU IN IT</p>
+      <h2>Keep shining,<br><em>birthday girl.</em></h2>
+      <button class="text-btn" data-go="home">Back to the beginning ↑</button>
+    </section>
+  </main>
+
+  <footer><span>MADE WITH <b>♥</b> AND A LOT OF THOUGHT</span><span>FOR YOUR DAY, AND EVERY DAY AFTER ♡</span></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImg" src="" alt="Selected memory">
+    <p id="lightboxCaption"></p>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
